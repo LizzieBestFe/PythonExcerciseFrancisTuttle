@@ -1,0 +1,9 @@
+ProductID,ProductName,Category,ListPrice
+P-100,Laptop Basic,Hardware,650
+P-101,Laptop Pro,Hardware,"$1,200"
+P-102,Wireless Mouse,Accessories,25
+P-103,Keyboard,Accessories,45
+P-104,Monitor 24in,Hardware,210
+P-105,Cloud Backup,Service,15
+P-106,Security Training,Service,300
+P-107,Printer,Hardware,180

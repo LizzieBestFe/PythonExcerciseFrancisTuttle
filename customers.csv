@@ -1,0 +1,11 @@
+CustomerID,CustomerName,Industry,City,State,Status
+101,Green Valley High,Education,Oklahoma City,OK,Active
+102,Metro Skills Center ,Education,Norman,OK,active
+103,Sooner Health Clinic,Healthcare,Edmond,OK,Active
+104,Red River Auto,Automotive,Moore,OK,Inactive
+105,Prairie Foods,Food Service,Yukon,OK,Active
+106,Thunder Tech,Technology,Oklahoma City,OK,ACTIVE
+107,Capitol Office Supply,Office Supplies,Midwest City,OK,Active
+108,Lakeview Fitness,Fitness,Del City,OK,Inactive
+109,North Star Logistics,Logistics,Oklahoma City,OK,Active
+110,Route 66 Books,Retail,Bethany,OK,active
